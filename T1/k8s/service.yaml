@@ -4,7 +4,7 @@ metadata:
   name: nginx-service
   namespace: ns1
 spec:
-  type: ClusterIP
+  type: NodePort
   selector:
     app: nginx
   ports:
