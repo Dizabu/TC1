@@ -9,6 +9,8 @@ Redes (IC 7602), Verano 2026-2027
 - David Zamora Barrantes
 - Diego Zamora Bustos
 
+**Video de la tarea:** https://youtu.be/qV40v63uBac
+
 ---
 
 ## 1. ¿De qué trata este proyecto?
