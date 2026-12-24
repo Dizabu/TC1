@@ -4,7 +4,10 @@
 Escuela de Ingeniería en Computación
 Redes (IC 7602), Verano 2026-2027
 
-**Estudiante:** Diego Zamora
+**Estudiantes:**
+
+- David Zamora Barrantes
+- Diego Zamora Bustos
 
 ---
 
