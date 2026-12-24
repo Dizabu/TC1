@@ -24,6 +24,7 @@ En esta tarea se aprendió a construir, empaquetar, desplegar y administrar apli
 ```
 TC1/
 ├── README.md
+├── RECOMENDACIONES.md           # 10 recomendaciones y conclusiones
 └── T1/
     ├── docker/
     │   ├── api/                 # API en Flask
@@ -265,3 +266,7 @@ helm uninstall app-nereo
 helm uninstall persistent
 helm uninstall bootstrap
 ```
+
+## 5. Recomendaciones y conclusiones
+
+Las 10 recomendaciones y conclusiones de la tarea están en [RECOMENDACIONES.md](RECOMENDACIONES.md).
