@@ -1,0 +1,11 @@
+name: turing
+namespace: default
+nginx:
+  replicas: 1
+capp:
+  replicas: 1
+  image: dizabu/capp:latest
+api:
+  replicas: 1
+  image: dizabu/api:latest
+  port: 8080
